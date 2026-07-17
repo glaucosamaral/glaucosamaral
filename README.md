@@ -33,7 +33,7 @@ Web & Mobile developer focused on building practical, full-stack solutions. I tu
 
 ## Featured Projects
 
-### [GS Tech System](https://github.com/glaucosamaral/gs-tech-system)
+### GS Tech System
 Business management system for a tech company. Handles budgets, service orders, and technical reports with versioned documents, image uploads, audit logging, and a role-based dashboard.
 
 `React` `Node.js` `Express` `PostgreSQL` `Docker` `JWT` `Cloudflare`
@@ -42,22 +42,22 @@ Business management system for a tech company. Handles budgets, service orders, 
 
 ---
 
-### [Saraiva Agendamento](https://github.com/glaucosamaral/agendamento-react)
+### Saraiva Agendamento
 Service scheduling platform with interactive calendar (drag-and-drop), work teams, vehicles, and PDF generation. Integrates with external SQL Server for customer lookup.
+
+**Acompanhamentos (Follow-ups):** Each scheduling record supports a full follow-up timeline where collaborators can register activities, observations, photos (captured via camera or uploaded from gallery), and freehand drawings on a canvas. This allows real-time tracking of service progress directly from the field.
 
 `React 19` `Vite` `Express 5` `SQLite` `FullCalendar` `Fabric.js` `Puppeteer`
 
 ---
 
-### [Saraiva ODM](https://github.com/glaucosamaral/odm-react)
+### Saraiva ODM
 Measurement orders and receipts system. Generates on-demand A4 PDFs, tracks follow-ups with photos and freehand drawings. Integrates with Firebird ERP for client data.
+
+**Acompanhamentos (Follow-ups):** Measurement orders include a per-order follow-up timeline where inspectors can attach observations, photos, and freehand sketches drawn on a Fabric.js canvas. Each follow-up is timestamped and linked to the order, providing a complete audit trail of the measurement process from visit to completion.
 
 `React 18` `Vite` `Express 4` `SQLite` `Firebird` `Bootstrap` `Fabric.js`
 
 ---
 
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=glaucosamaral&show_icons=true&theme=radical&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=glaucosamaral&layout=compact&theme=radical&hide_border=true)
+*Private repositories. Demo versions with simulated data coming soon.*
