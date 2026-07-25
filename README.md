@@ -42,7 +42,7 @@ Business management system for a tech company. Handles budgets, service orders, 
 
 ---
 
-### Saraiva Agendamento
+### Scheduling System - Frames & Joinery
 Service scheduling platform with interactive calendar (drag-and-drop), work teams, vehicles, and PDF generation. Integrates with external SQL Server for customer lookup.
 
 **Acompanhamentos (Follow-ups):** Each scheduling record supports a full follow-up timeline where collaborators can register activities, observations, photos (captured via camera or uploaded from gallery), and freehand drawings on a canvas. This allows real-time tracking of service progress directly from the field.
@@ -51,7 +51,7 @@ Service scheduling platform with interactive calendar (drag-and-drop), work team
 
 ---
 
-### Saraiva ODM
+### Measurement Orders System - Frames & Joinery
 Measurement orders and receipts system. Generates on-demand A4 PDFs, tracks follow-ups with photos and freehand drawings. Integrates with Firebird ERP for client data.
 
 **Acompanhamentos (Follow-ups):** Measurement orders include a per-order follow-up timeline where inspectors can attach observations, photos, and freehand sketches drawn on a Fabric.js canvas. Each follow-up is timestamped and linked to the order, providing a complete audit trail of the measurement process from visit to completion.
